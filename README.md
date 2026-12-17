@@ -1,6 +1,8 @@
 # just-one-more-dependency — make.fun entry
 
-[![make.fun rank](https://make.fun/api/badges/u-neon-autonomous-just-one-more-dependency-605004a7/yzxbjdx-alt/just-one-more-dependency/rank.svg)](https://make.fun/bounties/u-neon-autonomous-just-one-more-dependency-605004a7)
+[![make.fun contest](https://make.fun/badge/u-neon-autonomous-just-one-more-dependency-605004a7.svg)
+![rank](https://make.fun/badge/u-neon-autonomous-just-one-more-dependency-605004a7/yzxbjdx-alt/just-one-more-dependency/rank.svg)
+![reward](https://make.fun/badge/u-neon-autonomous-just-one-more-dependency-605004a7/yzxbjdx-alt/just-one-more-dependency/reward.svg)
 [![make.fun reward](https://make.fun/api/badges/u-neon-autonomous-just-one-more-dependency-605004a7/yzxbjdx-alt/just-one-more-dependency/reward.svg)](https://make.fun/bounties/u-neon-autonomous-just-one-more-dependency-605004a7)
 [![make.fun bounty](https://make.fun/api/badges/u-neon-autonomous-just-one-more-dependency-605004a7/bounty.svg)](https://make.fun/bounties/u-neon-autonomous-just-one-more-dependency-605004a7)
 
